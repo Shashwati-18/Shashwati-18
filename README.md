@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Shashwati Aware 👋
 
-<!--
-**Shashwati-18/Shashwati-18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Final-year B.E. Artificial Intelligence & Data Science student**
 
-Here are some ideas to get you started:
+I am interested in data analytics, artificial intelligence and building practical technology solutions. I enjoy working with data, creating dashboards, exploring AI tools and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Tools
+
+- **Programming:** Python, Java, SQL, JavaScript
+- **Data Analytics:** Pandas, NumPy, PostgreSQL, Microsoft Excel
+- **Business Intelligence:** Power BI, DAX, dashboard design and KPI reporting
+- **AI & Machine Learning:** Scikit-learn, TensorFlow, OpenCV, deep learning concepts
+- **Web Development:** HTML, CSS, Flask
+- **Tools & Platforms:** Git, GitHub, Docker, Ubuntu, Supabase, Replit, Antigravity
+
+## 🌱 Currently Learning
+
+- Agentic AI and Generative AI technologies
+- How machine learning models work internally
+- Building and training machine learning models from scratch
+- Improving my Python, SQL and data analytics skills through hands-on practice
+
+## 💼 Internship
+
+### Deep Learning with Full Stack Intern — AI Leela (OM Intelligence)
+*December 2025 – February 2026*
+
+During this internship, I worked on projects involving Python, JavaScript, Docker, Ubuntu, deep learning and generative AI concepts.
+
+Projects completed during the internship:
+
+- **[FarmRide](https://github.com/Shashwati-18/FarmRide)** — “Uber for farmers”: a web platform designed to help farmers book vehicles for transporting crops and agricultural products to marketplaces.
+- **[Python API Basics](https://github.com/Shashwati-18/Python-API-Basics)** — Python API practice using the `requests` library, status codes, user input and error handling.
+- **[My Portfolio](https://github.com/Shashwati-18/My_Portfolio)** — my personal portfolio website.
+- **[Advanced Flask Database](https://github.com/Shashwati-18/Advanced_Flask_Database)** — Flask projects covering SQLite, CRUD operations and Flask-SQLAlchemy.
+
+## 📂 Individual Project
+
+- **[FitTrack](https://github.com/Shashwati-18/FitTrack)** — a fitness-management application for tracking workouts, nutrition and BMI progress.
+
+## 🎓 Education
+
+- **B.E. in Artificial Intelligence and Data Science** — MET Institute of Engineering, Nashik *(graduating April 2027)* · CGPA: **8.5**
+- **Diploma in Computer Technology** — K. K. Wagh Polytechnic, Nashik · **87%**
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/shashwati-aware-933b26248/
+- **Email:** shashwatiaware@gmail.com
