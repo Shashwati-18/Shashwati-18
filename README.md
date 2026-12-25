@@ -31,11 +31,12 @@ Projects completed during the internship:
 
 - **[FarmRide](https://github.com/Shashwati-18/FarmRide)** — “Uber for farmers”: a web platform designed to help farmers book vehicles for transporting crops and agricultural products to marketplaces.
 - **[Python API Basics](https://github.com/Shashwati-18/Python-API-Basics)** — Python API practice using the `requests` library, status codes, user input and error handling.
-- **[My Portfolio](https://github.com/Shashwati-18/My_Portfolio)** — my personal portfolio website.
-- **[Advanced Flask Database](https://github.com/Shashwati-18/Advanced_Flask_Database)** — Flask projects covering SQLite, CRUD operations and Flask-SQLAlchemy.
+- **My Portfolio** — my personal portfolio website.
+- **Advanced Flask Database** — Flask projects covering SQLite, CRUD operations and Flask-SQLAlchemy.
 
-## 📂 Individual Project
+## 📂 Individual Projects
 
+- **[Customer Shopping Behaviour Analysis](https://github.com/Shashwati-18/customer-shopping-behaviour-analysis)** — end-to-end data analytics project: Python/Pandas data cleaning, PostgreSQL SQL analysis of 10 stakeholder questions, and an interactive Power BI dashboard on 3.9K customers.
 - **[FitTrack](https://github.com/Shashwati-18/FitTrack)** — a fitness-management application for tracking workouts, nutrition and BMI progress.
 
 ## 🎓 Education
